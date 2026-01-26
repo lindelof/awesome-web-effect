@@ -13,6 +13,7 @@ Not limited to any framework (react, vue, angular, etc.), as long as the effect 
 
 ### Background Decoration
 
+- [beautiful-backgrounds.js](https://github.com/Niekes/beautiful-backgrounds) – Framework-agnostic web components for high-performance, animated backgrounds (particles, grids, ribbons, effects) with zero setup and full customization.
 - [particles-bg](https://github.com/lindelof/particles-bg) - React component for particles backgrounds
 - [particles-bg-vue](https://github.com/lindelof/particles-bg-vue) - A vue.js particles animation background component. Use it to make your website look cool.
 - [sparticles](https://github.com/simeydotme/sparticles) - Vanilla particles which can be used in a background or in a container, very fast and lightweight.
