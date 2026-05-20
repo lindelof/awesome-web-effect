@@ -95,6 +95,7 @@ Not limited to any framework (react, vue, angular, etc.), as long as the effect 
 - [PageRevealEffects](https://github.com/codrops/PageRevealEffects) - Some ideas for modern multi-layer page transitions using CSS Animations.
 - [ngView-animation-effects](https://github.com/dfsq/ngView-animation-effects) - Demonstration of different animation effects with AngularJS ngView directive.
 - [WobblySlideshowEffect](https://github.com/codrops/WobblySlideshowEffect) - The slides in this slideshow wobble as they move. The effect is based on Sergey Valiukh's Dribbble shot and was made using Snap.svg and morphing SVG paths.
+- [Vysmo Transitions](https://github.com/vysmodev/vysmo) - 60 endpoint-correct WebGL 2 transitions with mesh and multi-pass support. Tree-shakable, ~5 KB gzipped, MIT licensed.
 
 ### Rain & Snow
 - [RainEffect](https://github.com/codrops/RainEffect) - Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.
