@@ -25,6 +25,7 @@ Not limited to any framework (react, vue, angular, etc.), as long as the effect 
 - [jquery.adaptive-backgrounds.js](https://github.com/briangonzalez/jquery.adaptive-backgrounds.js) - A simple jQuery plugin to extract the dominant color of an image and apply it to the background of its parent element.
 - [fixed-background-effect](https://github.com/CodyHouse/fixed-background-effect) - A simple template that takes advantage of the background-attachment CSS property to create a fixed background effect.
 - [jquery-warpdrive-plugin](https://github.com/NiklasKnaack/jquery-warpdrive-plugin) - Warp drive is a lightweight jQuery plugin that helps you create a cool, interactive, configurable, HTML5 canvas based warp drive/starfield effect.
+- [halloween.js](https://github.com/rogulia/halloween.js) - Zero-dependency Halloween screen-corner decorations and ambient page effects for any website.
 
 
 ### Mouse Effect
